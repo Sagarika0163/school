@@ -1,0 +1,16 @@
+:root{--ink:#14324a;--green:#1f6f5c;--paper:#eef4f3;--rule:#b9d3d8;--margin:#d9534f;--gold:#f2b632}
+body{background:var(--paper);color:var(--ink);font-family:"Trebuchet MS",Verdana,sans-serif}
+header{background:var(--ink);padding:.8rem 1rem;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem;border-bottom:5px solid var(--gold)}
+header a{color:#fff;text-decoration:none}.brand{font:700 1.5rem Georgia,serif}
+nav{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+h1,h2{font-family:Georgia,serif}h2{font-size:1.3rem;grid-column:1/-1}
+.sheet{background:#fff linear-gradient(90deg,transparent 10px,var(--margin) 10px,var(--margin) 12px,transparent 12px);border:1px solid var(--rule);padding:1rem 1rem 1rem 1.6rem;margin-bottom:1rem}
+.table td,.table th{background:transparent;border-color:var(--rule)}
+.stats{display:flex;flex-wrap:wrap;gap:2rem;margin:1rem 0}.stats b{display:block;font:700 1.7rem Georgia,serif}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.6rem}details .grid{margin-top:1rem}
+.btn-main{background:var(--green);color:#fff}.btn-main:hover,.btn-main:focus{background:var(--ink);color:#fff}
+.login{max-width:380px;margin:8vh auto}.login label{display:block;margin-bottom:1rem}
+.row-line{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;border-bottom:1px solid var(--rule);padding:.6rem 0}
+.row-line legend{font-size:1rem;margin:0;width:16rem;float:left}
+.pick{padding:.3rem .8rem;border:1px solid var(--rule)}.P:has(:checked){background:#cfeadf}.A:has(:checked){background:#f8d4d2}
+.low{color:#b02a25!important;font-weight:700}
